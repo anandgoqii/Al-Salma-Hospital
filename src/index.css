@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "IBM Plex Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --color-medical-teal: #0F8B8D;
+  --color-clinical-blue: #3A86FF;
+  --color-soft-cyan: #EAF8F8;
+  --color-success-green: #22C55E;
+  --color-warning-amber: #F59E0B;
+}
+
+/* Custom styles for clinical healthcare grade visuals */
+html, body {
+  margin: 0;
+  padding: 0;
+  user-select: none;
+  font-family: var(--font-sans);
+  background-color: #0c151c; /* Premium dark clinic ambient environment */
+  color: #1e293b;
+  min-height: 100vh;
+}
+
+/* Keyframe for medical pulse */
+@keyframes heartPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+}
+
+.clinical-pulse {
+  animation: heartPulse 1.4s ease-in-out infinite;
+}
+
+/* Simulated grid scanning line */
+@keyframes scanline {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(100%);
+  }
+}
+
+.medical-scanner-line {
+  animation: scanline 4s linear infinite;
+}
+
+/* Floating animation */
+@keyframes gentleslide {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.medical-float {
+  animation: gentleslide 3s ease-in-out infinite;
+}
+
+/* ECG canvas grid background */
+.ecg-grid-bg {
+  background-image: 
+    linear-gradient(rgba(15, 139, 141, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 139, 141, 0.08) 1px, transparent 1px);
+  background-size: 15px 15px;
+}
+
+/* Form and numeric pads helper */
+.number-pad-button {
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.number-pad-button:active {
+  transform: scale(0.92);
+  background-color: #0F8B8D;
+  color: white;
+}

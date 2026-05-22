@@ -1,0 +1,8 @@
+{
+  "name": "Al Salama Hospital",
+  "description": "Enterprise-grade bilingual landscape medical tablet and self-check-in kiosk simulator for Al Salama Hospital, Saudi Arabia, powered by GOQii HealthEngage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
